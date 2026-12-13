@@ -1,0 +1,44 @@
+name: Platform or format request
+description: Ask for a skill for a new platform, or for a format a skill does not cover yet.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Look through the open issues first. If someone has already asked, add your use to that issue.
+
+        A skill can publish only what the service named in its README can publish, so some requests have to wait for that service.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What are you asking for?
+      options:
+        - A platform that has no skill yet
+        - A format missing from an existing skill
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Platform
+    validations:
+      required: true
+  - type: input
+    id: format
+    attributes:
+      label: Format
+      description: The kind of post, such as a text post, a photo album or a short video.
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: What you want to publish
+      description: A post you would make with it, and how often. Leave out anything private, since this issue is public.
+    validations:
+      required: true
+  - type: textarea
+    id: documentation
+    attributes:
+      label: Public documentation
+      description: Links to the platform's own pages about this format and its limits, if you know them.

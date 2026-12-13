@@ -1,0 +1,71 @@
+name: Bug report
+description: A skill or one of its scripts does something wrong.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Update the skill to its latest release first, and look for your message in the Troubleshooting section of its README.
+
+        This issue is public. For a vulnerability, follow the [security policy](https://github.com/best-social-media-skills/.github/blob/main/SECURITY.md) instead.
+  - type: input
+    id: skill
+    attributes:
+      label: Skill
+      description: The name of the skill's repository.
+      placeholder: instagram-skill
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of the skill
+      description: In the first lines of the skill's `SKILL.md`.
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent
+      description: The agent you use the skill with, and its version.
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Operating system and Node.js version
+      description: Run `node --version` for the second one.
+      placeholder: Windows 11, v22.12.0
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you did
+      description: What you asked the agent, or the command you ran, step by step.
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: Exact message
+      description: The full output or error, copied as text. If there is none, say what you see.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+  - type: textarea
+    id: post-file
+    attributes:
+      label: Post file
+      description: The smallest post file that shows the problem. Leave this empty if the problem has nothing to do with a post.
+      render: json
+  - type: checkboxes
+    id: private-data
+    attributes:
+      label: Private data
+      options:
+        - label: I removed keys, account ids and private links from this report.
+          required: true
