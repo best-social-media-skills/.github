@@ -6,7 +6,7 @@ Best Social Media Skills publishes open-source agent skills that help an AI agen
 
 ## Skills
 
-Each platform has its own skill in its own repository, so you install only the ones you post to.
+Each platform has its own skill in its own repository, so you install skills only for the platforms you post to.
 
 <!-- skills:start -->
 
@@ -19,11 +19,11 @@ Each platform has its own skill in its own repository, so you install only the o
 
 <!-- skills:end -->
 
-The skills write and publish posts. They do not answer comments or read statistics.
+The skills write and publish posts, but do not answer comments or read statistics.
 
 ## Quick start
 
-You need an agent that reads Agent Skills and Node.js 22 or later. The `skills` command itself needs Node.js 22.20 or later.
+You need Node.js 22 or later and an agent that reads Agent Skills. The `skills` command needs Node.js 22.20 or later.
 
 1. Install a skill, here the one for Instagram. The command asks which agents to install it for.
 
@@ -35,16 +35,16 @@ You need an agent that reads Agent Skills and Node.js 22 or later. The `skills` 
 
    > Write the Instagram post about our new rye sourdough, out tomorrow at 7am. Use photos/rye.jpg.
 
-3. The agent writes the post, checks it and gives you the path of a preview page. Open it in your browser and ask for changes until it looks right.
+3. The agent writes the post, checks it and gives you the path of a preview page. Open the page in your browser and ask for changes until the post looks right.
 
 4. To publish from the agent, connect your Instagram account as the [skill's README](https://github.com/best-social-media-skills/instagram-skill) explains. You can also stop at step 3 and post by hand.
 
 ## How it works
 
 1. The agent writes the post for the platform and format you asked for, and saves it in a JSON file. It asks for what it still needs, such as the account or the time.
-2. A script checks the post offline, against the platform's limits and the fields each format takes. It reports, for example, an Instagram caption over 2,200 characters or a YouTube title over 100.
+2. A script checks the post offline, against the platform's limits and the fields each format takes. For example, it reports an Instagram caption over 2,200 characters or a YouTube title over 100.
 3. A second script writes the preview, an HTML page that shows the post in the frame of its format, with each count next to its limit.
-4. The agent publishes after you confirm. It shows you the exact text, media, account and time, and waits for your yes. If anything changes after that, it asks again. It can also schedule the post or add it to a queue, and tell you later whether it went out.
+4. The agent shows you the exact text, media, account and time, and publishes once you say yes. If anything changes after that, it asks again. It can also schedule the post or add it to a queue, and tell you later whether it went out.
 
 ## Supported agents
 
@@ -61,7 +61,7 @@ The `skills` command asks which agents to install for. Most agents also have the
 | VS Code | A copy of the skill folder in your project |
 | Claude.ai | Upload of the zip from the skill's releases page |
 
-Each skill's README has the exact commands for every agent in this table. The plugins and the extension also add the MCP server the agent publishes through. `npx skills add`, the zip and a copied folder add the skill only.
+The commands for all these agents are in each skill's README. The plugins and the extension also add the MCP server the agent publishes through. `npx skills add`, the zip and a copied folder add the skill only.
 
 ## What works with no account
 
@@ -78,7 +78,7 @@ The account is with the service named in the skill's README. That README also li
 
 ### What is an agent skill?
 
-An agent skill is a folder with a `SKILL.md` file of instructions that an AI agent loads when your request matches it. The folder can also hold scripts and reference files. Here they are the offline check, the preview and the platform's limits. The Claude Code documentation has a [longer explanation](https://code.claude.com/docs/en/skills).
+An agent skill is a folder with a `SKILL.md` file of instructions that an AI agent loads when your request matches it. The folder can also contain scripts and reference files. In these skills, those are the offline check, the preview and the platform's limits. The Claude Code documentation has a [longer explanation](https://code.claude.com/docs/en/skills).
 
 ### Which platforms are covered?
 
@@ -86,15 +86,15 @@ The skills cover Facebook, Instagram, TikTok and YouTube. On Facebook they post 
 
 ### Do I need an account?
 
-You need no account to write, check or preview a post. Publishing, scheduling and queueing need an account with the service named in the skill's README, connected to your Page, account or channel.
+You can write, check and preview a post without an account. Publishing, scheduling and queueing need an account with the service named in the skill's README, connected to your Page, account or channel.
 
 ### What does it cost?
 
-The skills are free and open source, under the MIT License. Publishing uses the service named in the skill's README. It has a free plan, which is enough to start, and the README gives its allowances and a link to current prices.
+The skills are free and open source, under the MIT License. Publishing uses the service named in the skill's README. That service has a free plan you can start on, and the README lists the plan's allowances and links to current prices.
 
 ### Can the agent publish without asking me?
 
-No, each skill tells the agent to show you the exact post and wait for your yes before it publishes, schedules or queues anything. If one word changes after your yes, it asks again.
+No, each skill tells the agent to show you the exact post and wait for your approval before it publishes, schedules or queues anything. If one word changes after you approve, it asks again.
 
 ### Are these official tools of the platforms?
 
@@ -102,8 +102,8 @@ No, this project is not affiliated with, endorsed by or sponsored by Meta, TikTo
 
 ### How do I report a bug or ask for a platform?
 
-Open an issue in the repository of the skill that has the bug. Include the command, its output and your Node.js version, and never a key. To ask for a new platform, open an issue in the [`.github` repository](https://github.com/best-social-media-skills/.github).
+Open an issue in the repository of the skill that has the bug. Include the command, its output and your Node.js version, but never include a key. To ask for a new platform, open an issue in the [`.github` repository](https://github.com/best-social-media-skills/.github).
 
 ## License
 
-The skills are under the MIT License. Each skill's repository holds its `LICENSE` file. The text of this page is under [the same license](https://github.com/best-social-media-skills/.github/blob/main/LICENSE).
+The skills are under the MIT License. Each skill's repository has its own `LICENSE` file. The text of this page is under [the same license](https://github.com/best-social-media-skills/.github/blob/main/LICENSE).

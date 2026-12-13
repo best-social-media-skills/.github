@@ -1,8 +1,8 @@
 # Best Social Media Skills: profile and community files
 
-This repository holds the profile page, the logo and the community files of [Best Social Media Skills](https://github.com/best-social-media-skills), which publishes agent skills for Facebook, Instagram, TikTok and YouTube posts. Each skill has its own repository, listed on the organization's page.
+This repository contains the profile page, the logo and the community files of [Best Social Media Skills](https://github.com/best-social-media-skills), which publishes agent skills for Facebook, Instagram, TikTok and YouTube posts. Each skill has its own repository, listed on the organization's page.
 
-| Path | What it holds |
+| Path | Contents |
 | --- | --- |
 | `profile/README.md` | The organization's page |
 | `profile/assets/` | The logo, for light and dark backgrounds, the avatar and the social preview image |

@@ -1,6 +1,6 @@
 # Security policy
 
-Report a vulnerability privately, through GitHub's private vulnerability reporting. Do not open a public issue or pull request for it, and do not describe it in an existing one.
+Report a vulnerability through GitHub's private vulnerability reporting. Do not open a public issue or pull request for it, and do not describe it in an existing one.
 
 ## Supported versions
 
@@ -39,6 +39,6 @@ Replace every real key, account id and private link with a made-up one. If a key
 ## What to expect
 
 - The report is visible to you and the maintainers until an advisory is published.
-- The maintainers answer in the report itself, and may ask you for more detail there. No response time is guaranteed.
+- The maintainers answer in the report, and may ask you for more detail there. No response time is guaranteed.
 - If the problem is confirmed, it is fixed in a new release of the skill. If it is not, the maintainers tell you why in the report.
 - Please keep the details private until the fix is released. GitHub credits you on the advisory, and you can decline the credit.
